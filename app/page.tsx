@@ -11,12 +11,13 @@ import { ImagesBadge } from "@/components/ui/images-badge";
 
 const skills = {
   shopify: [
+    "Shopify",
+    "Shopify Liquid",
     "Shopify Polaris",
-    "Liquid",
     "Shopify CLI",
-    "Shopify App Development",
-    "Embedded Apps",
+    "Embedded App Development",
     "Shopify Theme Development",
+    "Shopify Headless Development",
   ],
   frontend: [
     "React.js",
@@ -27,35 +28,31 @@ const skills = {
     "CSS",
     "Tailwind CSS",
     "Vite",
-    "Framer Motion",
+    "REST APIs",
   ],
-  backend: ["Node.js", "MongoDB", "Appwrite", "Supabase", "Python"],
+  backend: ["Node.js", "MongoDB", "Appwrite", "Firebase", "Supabase"],
   tools: [
+    "Git",
     "GitHub",
-    "Postman",
     "VS Code",
-    "Cursor",
+    "Postman",
     "Vercel",
-    "Clerk",
-    "Gemini AI",
+    "Cursor",
     "Figma",
     "Canva",
   ],
-};
+}
 
 const experiences = [
   {
     role: "Frontend Developer",
     company: "EcomZenith LLP",
     companyUrl: "https://ecomzenith.com/",
-    duration: "Aug 2025 – Present",
+    duration: "Sep 2025 – Nov 2026",
     points: [
       "Developed embedded Shopify applications using React.js and Shopify Polaris, following Shopify's design system and UX guidelines.",
-      "Built and maintained the complete frontend of SEOLister, a SaaS platform, using Next.js, React.js, and modern frontend technologies.",
-      "Designed responsive interfaces for dashboards, product listing management, and AI-powered SEO optimization features.",
-      "Created reusable Polaris components and scalable UI architectures for Shopify applications.",
-      "Customized Shopify app interfaces to improve merchant workflows and usability.",
-      "Optimized application performance through efficient component rendering, responsive design, and frontend best practices.",
+      "Built and maintained the complete frontend of SEOLister, an AI-powered SaaS platform, using Next.js and React.js.",
+      "Designed and implemented responsive interfaces for dashboards, product listing management, and AI-powered SEO optimization features.",
     ],
   },
   {
@@ -64,52 +61,41 @@ const experiences = [
     companyUrl: "https://thedigicoders.com/",
     duration: "Mar 2025 – Sep 2025",
     points: [
-      "Built intuitive, user-friendly frontend interfaces.",
-      "Developed responsive UI components for seamless experiences across devices and browsers.",
+      "Developed intuitive and user-friendly frontend interfaces.",
+      "Built responsive UI components for seamless experiences across devices and browsers.",
       "Collaborated with design teams to translate UI/UX designs into functional web interfaces.",
       "Built and maintained web application frontends with a focus on usability and performance.",
     ],
   },
-  {
-    role: "Python Summer Training",
-    company: "SV Infotech",
-    companyUrl: "https://www.svinfotech.co.in/",
-    duration: "Aug 2024 – Sep 2024",
-    points: [
-      "Completed hands-on training in Python programming fundamentals.",
-      "Built basic applications focused on logic building and problem-solving.",
-      "Gained exposure to real-world development practices and debugging techniques.",
-    ],
-  },
-];
+]
 
 const projects = [
   {
-    name: "Munch Menu",
-    tech: ["Next.js", "React.js", "Tailwind CSS", "Supabase", "Cloudflare AI"],
+    name: "LOCAL11 – Cricket WebApp",
+    tech: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS"],
     description:
-      "Restaurant SaaS platform for QR-based ordering and digital menus, with dashboards for menu management, order tracking, and kitchen operations. Includes AI-powered menu creation that extracts and organizes menu items from images.",
-    live: "https://munchmenu.local11.online/",
+      "Cricket matchmaking platform enabling users to discover nearby matches and connect with local players, with match discovery and location-based browsing interfaces.",
+    live: "https://local11cricket.vercel.app/matches",
     code: "#",
   },
   {
     name: "HostelCart India",
     tech: ["React.js", "Appwrite", "Tailwind CSS", "Google OAuth"],
     description:
-      "Student-focused marketplace for buying and selling second-hand items within a local city, with Google OAuth authentication and Appwrite for database, auth, and real-time backend services.",
+      "Student-focused marketplace enabling users to buy and sell second-hand items within their local cities, with Appwrite backend services and Google OAuth authentication.",
     live: "https://hostelcartindia.live",
     code: "#",
   },
   {
-    name: "Greenyz Shopify Theme",
-    tech: ["Shopify Liquid", "HTML", "CSS", "JavaScript"],
+    name: "Greenyz – Shopify Theme",
+    tech: ["Shopify", "Liquid", "HTML", "CSS", "JavaScript", "Shopify CLI"],
     description:
-      "Custom Shopify theme built from scratch with reusable sections and blocks for Theme Editor customization. Includes responsive, mobile-first layouts for homepage, product, collection, cart, and navigation pages.",
+      "Custom Shopify theme with reusable sections and blocks for Theme Editor customization. Includes responsive layouts for homepage, product, collection, cart, and navigation pages.",
     live: "https://sprinto-dev.myshopify.com/",
     code: "1234",
     storePassword: true,
   },
-];
+]
 
 const achievements = [
   {
@@ -135,16 +121,10 @@ const education = [
   {
     school: "Government Polytechnic Kanpur",
     location: "Kanpur Nagar, Uttar Pradesh",
-    detail: "Diploma in Information Technology",
-    duration: "2022 – 2025",
+    detail: "Diploma in Information Technology — 81%",
+    duration: "Aug 2022 – Aug 2025",
   },
-  {
-    school: "Om Sai Vidya Mandir Inter College",
-    location: "Lakhimpur Kheri, Uttar Pradesh",
-    detail: "Intermediate (Class XII), Science Stream — 76.6%",
-    duration: "2020 – 2022",
-  },
-];
+]
 
 const socialLinks = [
   { label: "Email", href: "mailto:akhileshverma734@gmail.com" },
@@ -153,7 +133,7 @@ const socialLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
-function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+function Section({ id, title, children }) {
   return (
     <section id={id} className="border-t border-dotted border-zinc-300 pt-8">
       <p className="mb-4 text-[11px] font-semibold uppercase tracking-[0.18em] text-zinc-500">{title}</p>
@@ -198,9 +178,9 @@ export default function Home() {
               <Highlight className="text-black dark:text-white">
                 React.js, Next.js, and Tailwind CSS
               </Highlight>
-              . Skilled in creating scalable UI architectures, AI-powered SaaS platforms, and
-              high-performance user experiences, with additional expertise in Shopify app development
-              using Polaris and Shopify theme development using Liquid.
+              . Skilled in developing scalable UI architectures, AI-powered SaaS platforms, and
+              high-performance user interfaces, with additional expertise in Shopify app development
+              using Shopify Polaris and custom Shopify theme development using Liquid.
             </p>
           </div>
 
